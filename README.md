@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vane Solutions - Analyse vidéo IA pour l'escrime
 
-## Getting Started
+Application web moderne pour l'analyse vidéo IA de l'escrime, conçue pour les coachs et académies.
 
-First, run the development server:
+## 🚀 Technologies
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 16** avec App Router
+- **TypeScript**
+- **Tailwind CSS** (v4)
+- **React**
+
+## 📁 Structure du projet
+
+```
+├── app/                    # Pages Next.js (App Router)
+│   ├── page.tsx           # Landing page
+│   ├── produit/           # Page produit
+│   ├── coach/             # Dashboard coach
+│   ├── athlete/[id]/      # Profil athlète (dynamique)
+│   ├── academies/         # Page académies
+│   ├── tarifs/            # Page tarifs
+│   ├── a-propos/          # Page à propos
+│   └── contact/           # Page contact
+├── components/            # Composants réutilisables
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   ├── Button.tsx
+│   ├── StatCard.tsx
+│   └── FeatureCard.tsx
+└── public/                # Assets statiques
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Design
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Thème**: Dark par défaut
+- **Couleurs principales**: 
+  - Bleu électrique (#00d4ff) pour les CTAs
+  - Vert néon (#00ff88) pour les accents
+  - Fond sombre (#0a0a0a)
+- **Style**: Inspiré des outils d'analyse sportive (Hudl, Second Spectrum)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Démarrage
 
-## Learn More
+```bash
+# Installer les dépendances
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# Lancer le serveur de développement
+npm run dev
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Build de production
+npm run build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Lancer en production
+npm start
+```
 
-## Deploy on Vercel
+L'application sera accessible sur [http://localhost:3000](http://localhost:3000)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Pages disponibles
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `/` - Landing page
+- `/produit` - Détails du produit
+- `/coach` - Dashboard coach
+- `/athlete/[id]` - Profil athlète
+- `/academies` - Page académies
+- `/tarifs` - Tarifs
+- `/a-propos` - À propos
+- `/contact` - Contact
+
+## 📝 Notes
+
+- Toutes les données sont mockées (pas de backend)
+- Les graphiques sont des visualisations statiques
+- Le formulaire de contact affiche une confirmation mais n'envoie pas réellement de données
+
+## 🎯 Fonctionnalités
+
+- ✅ Navigation responsive avec menu mobile
+- ✅ Dashboard coach avec statistiques
+- ✅ Profils d'athlètes avec patterns détectés
+- ✅ Pages marketing complètes
+- ✅ Design moderne et professionnel
+- ✅ Interface en français
